@@ -61,3 +61,8 @@ Permissions are stored as **bit flags** using bitwise operations:
 Example:
 ```cpp
 permission |= 4; // Allow delete user
+
+```
+Checking Permission Logic : 
+(permission >> (choice - 1)) & 1
+
